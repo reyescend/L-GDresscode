@@ -38,7 +38,6 @@ const COLOR_PALETTE = {
   women: [
     {
       title: "Soft Greens",
-      description: "Inspired by Mediterranean olive groves.",
       colors: [
         { name: "Olive", hex: "#6F7552" },
         { name: "Forest Green", hex: "#3F5B3A" },
@@ -85,7 +84,6 @@ const COLOR_PALETTE = {
   men: [
     {
       title: "Tailored Greens",
-      description: "Relaxed Mediterranean suiting.",
       colors: [
         { name: "Olive", hex: "#6F7552" },
         { name: "Sage", hex: "#8D9A7A" },
@@ -163,7 +161,7 @@ const MEN_IMAGES = [
   },
   {
     src: "https://parkavenuegents.com/cdn/shop/files/s2_2274d790-ad3b-4223-bdc7-883b92fb8645.jpg?v=1774069950&width=1080",
-    alt: "Stone Mediterranean tailoring",
+    alt: "Stone tailoring",
     caption: "Stone Separates",
   },
 ];
@@ -182,7 +180,6 @@ const MEN_LIST = [
   "Olive, cocoa, mushroom, taupe, mocha, walnut",
   "Open-collar or crisp dress shirts",
   "Leather loafers or refined dress shoes",
-  "Mediterranean-inspired tailoring",
 ];
 const AVOID_LIST = [
   "Anything close to White",
@@ -387,7 +384,7 @@ export default function Page() {
             >
               Wedding Guest Guide<br />
               <span className="text-base block mt-2 max-w-md mx-0 md:mx-auto leading-snug">
-                An editorial guide inspired by timeless Mediterranean luxury and understated elegance.
+                An editorial guide inspired by timeless luxury and understated elegance.
               </span>
             </motion.p>
             <div className="mt-14 flex flex-wrap justify-start md:justify-center gap-4">
@@ -432,7 +429,7 @@ export default function Page() {
             viewport={{ once: true }}
             transition={{ delay: 0.15, duration: 0.7 }}
           >
-            Cocktail to Semi-Formal. We invite our guests to embrace refined Mediterranean elegance through modest silhouettes, luxurious fabrics, and rich earthy tones. To preserve the atmosphere we've envisioned, we kindly ask guests to avoid white-inspired shades, black, bright or neon colors, and instead embrace muted earth tones inspired by Mediterranean landscapes.
+            Cocktail to Semi-Formal. We invite our guests to embrace refined elegance through modest silhouettes, luxurious fabrics, and rich earthy tones. To preserve the atmosphere we've envisioned, we kindly ask guests to avoid white-inspired shades, black, bright or neon colors, and instead embrace muted earth tones.
           </motion.p>
         </section>
         {/* Color Palette */}
@@ -753,7 +750,7 @@ export default function Page() {
               className="max-w-2xl mx-auto mb-8 text-center text-cocoa/90 font-light"
               variants={fadeInUp}
             >
-              To help create the warm, timeless atmosphere we've envisioned, we warmly welcome Mediterranean earth tones including terracotta, burnt orange, rust, clay, mustard, olive, forest green, rich browns, and other muted natural hues. We simply ask guests to avoid white-inspired shades, solid black attire, highly saturated jewel tones, neon colors, and styles that distract from the overall aesthetic.
+              To help create the warm, timeless atmosphere we've envisioned, we warmly welcome  earth tones including terracotta, burnt orange, rust, clay, mustard, olive, forest green, rich browns, and other muted natural hues. We simply ask guests to avoid white-inspired shades, solid black attire, highly saturated jewel tones, neon colors, and styles that distract from the overall aesthetic.
             </motion.p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mb-12">
               {[
@@ -784,7 +781,7 @@ export default function Page() {
             </div>
             <div className="max-w-3xl mx-auto mb-10 rounded-3xl border border-espresso/10 bg-white/30 backdrop-blur-xl p-6 text-center">
               <p className="text-cocoa font-light leading-8">
-                Warm Mediterranean shades such as terracotta, burnt orange, rust, clay, mustard, olive, forest green, deep forest, juniper, eucalyptus, camel, caramel, walnut, chestnut, taupe, muted teal, agave, burgundy, and merlot are warmly encouraged. We kindly ask guests to avoid anything close to white, ivory, cream, champagne, solid black attire, emerald green, bright jewel tones, neon colors, and loud prints.
+                Shades such as terracotta, burnt orange, rust, clay, mustard, olive, forest green, deep forest, juniper, eucalyptus, camel, caramel, walnut, chestnut, taupe, muted teal, agave, burgundy, and merlot are warmly encouraged. We kindly ask guests to avoid anything close to white, ivory, cream, champagne, solid black attire, emerald green, bright jewel tones, neon colors, and loud prints.
               </p>
             </div>
             <motion.ul
