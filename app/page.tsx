@@ -130,36 +130,41 @@ const COLOR_PALETTE = {
 
 const WOMEN_IMAGES = [
   {
-    src: "/women1.jpg",
-    alt: "Elegant olive satin midi dress",
-    caption: "Olive Evening",
+    src: "https://www.lulus.com/images/product/xlarge/12143701_2519291.jpg",
+    alt: "Olive satin evening dress",
+  
   },
   {
-    src: "/women2.jpg",
-    alt: "Modest mushroom satin dress",
-    caption: "Forest Elegance",
+    src: "https://images.urbndata.com/is/image/Anthropologie/92420991_037_b?$redesign-zoom-5x$",
+    alt: "Forest green formal dress",
+  
   },
   {
-    src: "/women3.jpg",
-    alt: "Elegant cocoa evening dress",
-    caption: "Terracotta Grace",
+    src: "https://di2ponv0v5otw.cloudfront.net/posts/2026/06/11/6a2b823221b801448853f2ec/l_wp_6a2b823221b801448853f2ed.webp",
+    alt: "Terracotta satin gown",
+   
+  },
+  {
+    src: "https://cdn-1.azazie.com/upimg/h65/bf/11/b555f3e57a09a27ab828d68cbb62bf11.jpg.webp",
+    alt: "Warm earth-tone gown",
+    caption: "Warm Earth Tones",
   },
 ];
 const MEN_IMAGES = [
   {
-    src: "/men1.jpg",
-    alt: "Relaxed olive linen suit",
-    caption: "Relaxed Olive Suit",
+    src: "https://images.quince.com/463JyEAR8hsXW6iLUEGQwr/4623682ad0a7b226791c18f1b0412a34/M-JKT-46-BAYOLI-01_EDITED.jpg?w=200&q=50&h=250&fm=webp&reqOrigin=website-ssr",
+    alt: "Olive linen suit",
+    caption: "Olive Tailoring",
   },
   {
-    src: "/men2.jpg",
-    alt: "Cocoa linen tailoring",
-    caption: "Cocoa Linen Suit",
+    src: "https://image.josbank.com/is/image/JosBank/3BN6_16_JOSEPH_A_BANK_TAN_MAIN?imPolicy=pdp2",
+    alt: "Camel tailored suit",
+    caption: "Camel Suit",
   },
   {
-    src: "/men3.jpg",
-    alt: "Stone tailored separates",
-    caption: "Stone Suit Separates",
+    src: "https://parkavenuegents.com/cdn/shop/files/s2_2274d790-ad3b-4223-bdc7-883b92fb8645.jpg?v=1774069950&width=1080",
+    alt: "Stone Mediterranean tailoring",
+    caption: "Stone Separates",
   },
 ];
 
