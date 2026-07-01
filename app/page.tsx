@@ -7,7 +7,7 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import { motion, AnimatePresence, useScroll } from "framer-motion";
+import { motion, AnimatePresence, useScroll, type Variants } from "framer-motion";
 import {
   Menu,
   X,
@@ -238,7 +238,7 @@ const grainTexture = {
 
 
 // Animation variants
-const fadeInUp = {
+const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 24 },
   visible: (i: number = 1) => ({
     opacity: 1,
@@ -346,7 +346,11 @@ export default function Page() {
         {/* Hero Section */}
         <section
           id="hero"
-          ref={(el) => (sectionsRef.current["hero"] = el)}
+         ref={(el) => {
+
+  sectionsRef.current["hero"] = el;
+
+}}
           className="relative min-h-[70vh] flex flex-col justify-center items-center bg-gradient-to-b from-stone via-stone/60 to-stone overflow-hidden py-24 sm:py-32"
           aria-label="Hero"
         >
@@ -400,7 +404,9 @@ export default function Page() {
         {/* Dress Code */}
         <section
           id="dress-code"
-          ref={(el) => (sectionsRef.current["dress-code"] = el)}
+          ref={(el) => {
+  sectionsRef.current["dress-code"] = el;
+}}
           className="max-w-4xl mx-auto px-6 py-20 sm:py-28"
           aria-labelledby="dress-code-title"
         >
@@ -427,7 +433,9 @@ export default function Page() {
         {/* Color Palette */}
         <section
           id="palette"
-          ref={(el) => (sectionsRef.current["palette"] = el)}
+          ref={(el) => {
+  sectionsRef.current["palette"] = el;
+}}
           className="bg-stone/40 py-24 px-6"
           aria-labelledby="palette-title"
         >
@@ -500,7 +508,9 @@ export default function Page() {
         {/* Women's Inspiration */}
         <section
           id="women"
-          ref={(el) => (sectionsRef.current["women"] = el)}
+          ref={(el) => {
+            sectionsRef.current["women"] = el;
+          }}
           className="max-w-6xl mx-auto px-6 py-24"
           aria-labelledby="women-title"
         >
@@ -606,7 +616,9 @@ export default function Page() {
         {/* Men's Inspiration */}
         <section
           id="men"
-          ref={(el) => (sectionsRef.current["men"] = el)}
+          ref={(el) => {
+            sectionsRef.current["men"] = el;
+          }}
           className="max-w-6xl mx-auto px-6 py-24"
           aria-labelledby="men-title"
         >
@@ -712,7 +724,9 @@ export default function Page() {
         {/* Kindly Avoid */}
         <section
           id="avoid"
-          ref={(el) => (sectionsRef.current["avoid"] = el)}
+          ref={(el) => {
+            sectionsRef.current["avoid"] = el;
+          }}
           className="bg-stone/80 py-20 px-6"
           aria-labelledby="avoid-title"
         >
@@ -783,7 +797,9 @@ export default function Page() {
         {/* Registry */}
         <section
           id="registry"
-          ref={(el) => (sectionsRef.current["registry"] = el)}
+          ref={(el) => {
+            sectionsRef.current["registry"] = el;
+          }}
           className="bg-stone/40 py-20 px-6"
           aria-labelledby="registry-title"
         >
@@ -826,7 +842,9 @@ export default function Page() {
         {/* FAQ */}
         <section
           id="faq"
-          ref={(el) => (sectionsRef.current["faq"] = el)}
+          ref={(el) => {
+            sectionsRef.current["faq"] = el;
+          }}
           className="surface-card overflow-hidden max-w-4xl mx-auto px-6 py-20"
           aria-labelledby="faq-title"
         >
